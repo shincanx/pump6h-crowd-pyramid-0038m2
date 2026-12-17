@@ -1,0 +1,11 @@
+Pump.fun 6H Paper Trading Sprint: Free Entry, Top 10 Paid
+
+It takes entries from the moment it is listed, 14:53:32 UTC on 2026-12-15, until the deadline, 20:55 UTC on 2026-12-17: about 54 hours 1 minute of entries.
+
+## What qualifies
+- Deterministic execution across both verification runs in the house sandbox
+- Meets the template's distinct-mints and maximum-drawdown guardrails
+- Finishes with net PnL strictly above holding cash after fees and slippage
+
+## Scoring
+The house pumpfun-replay template replays 6 hours of forward Solana chain data recorded after the submission deadline and ranks qualifying entries by net PnL (SOL), highest first. Exact ties go to the earlier submission receipt.
